@@ -1,1 +1,6 @@
-
+flask==3.0.3
+gunicorn==23.0.0
+google-auth==2.34.0
+google-api-python-client==2.145.0
+matplotlib==3.9.2
+pandas==2.2.2
